@@ -1,0 +1,16 @@
+.dd {
+  font-size: 0.625rem;
+  height: 1.5625rem;
+  line-height: 1.5625rem;
+  text-align: center;
+  margin: 0.625rem;
+  background-color: #bbb;
+}
+.dd > uni-text:nth-of-type(1) {
+  float: left;
+  margin-left: 0.625rem;
+}
+.dd > uni-text:last-of-type {
+  float: right;
+  margin-right: 0.625rem;
+}
